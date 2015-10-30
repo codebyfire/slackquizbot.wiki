@@ -7,9 +7,9 @@ Scroll down to bottom of the Integrations page and select Bots
 
 ![](http://i.imgur.com/LaWcW0O.png)
 
-Enter a name for the bot, we'll call it 'quiz_bot' here, then Add it.
+Enter a name for the bot, we'll call it 'quizbot' here, then Add it.
 
-![](http://i.imgur.com/7JlKpiU.png)
+![](http://i.imgur.com/0u7Sb5O.png)
 
 Slack has now created the bot for you. Keep this page open as you'll need this unique API token in a minute.
 
@@ -69,4 +69,3 @@ To add custom quizzes first create a new folder in the SlackBotDemo folder calle
 To create your quiz, use the Slack Quizbot Quiz Builder at http://codebyfire.github.io/slackquizbotbuilder/. Once you have completed your quiz and downloaded the JSON file, copy the JSON file into the data folder.
 
 Restart the Quizbot and it should have your new quiz available to run, you can check with `@quizbot list quizzes`
-
