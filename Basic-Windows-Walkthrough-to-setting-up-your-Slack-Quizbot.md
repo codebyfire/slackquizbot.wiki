@@ -44,11 +44,13 @@ You can now save and close this file. Back inside the SlackBotDemo folder, hold 
 ![](http://i.imgur.com/vFCGf0Z.png)
 
 The following line will install the specific Node code and only needs to be done once. Type in the following and press Enter
+
 `npm install slackquizbot`
 
 ![](http://i.imgur.com/r1yAm7t.png)
 
 Once that processes after a few seconds then you can start your QuizBot by typing the following and pressing Enter
+
 `node quizbot.js`
 
 Your window should look something like this
