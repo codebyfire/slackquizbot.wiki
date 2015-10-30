@@ -32,6 +32,7 @@ Rename the newly created to quizbot.js. Then right-click on it and open it in No
 Copy and paste the following text in:
 
 `var QuizBot = require('slackquizbot');`
+
 `var myQuizBot = new QuizBot("_YOUR_SLACK_BOT_TOKEN_");`
 
 Replace \_YOUR_SLACK_BOT_TOKEN\_ with the unique API token from the Bot page. It should now look like this
