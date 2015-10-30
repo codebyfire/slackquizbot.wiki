@@ -25,9 +25,9 @@ Next, create a new folder on your computer, in this example I'm creating a Slack
 
 ![](http://i.imgur.com/zeUGWK7.png)
 
-Rename the newly created to quiz_bot.js. Then right-click on it and open it in Notepad.
+Rename the newly created to quizbot.js. Then right-click on it and open it in Notepad.
 
-![](http://i.imgur.com/82yBq4v.png)
+![](http://i.imgur.com/jis8eoP.png)
 
 Copy and paste the following text in:
 
