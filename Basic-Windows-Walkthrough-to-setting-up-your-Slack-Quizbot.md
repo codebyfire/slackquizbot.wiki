@@ -33,7 +33,7 @@ Copy and paste the following text in:
 
 `var QuizBot = require('slackquizbot');`
 
-`var myQuizBot = new QuizBot("_YOUR_SLACK_BOT_TOKEN_");`
+`var myQuizBot = new QuizBot("_YOUR_SLACK_BOT_TOKEN_", "en");`
 
 Replace \_YOUR_SLACK_BOT_TOKEN\_ with the unique API token from the Bot page. It should now look like this
 
